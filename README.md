@@ -12,8 +12,6 @@ A one-line answer, in Indonesian, to the question "Apakah semua air sama?" — a
 
 In English: no — in a chemistry textbook all water is the same, but in the real world a gallon costs Rp20,000, tap water is free, and your tears are salty.
 
-The joke is the gap between the textbook and real life: the formula says H2O, the price tag and your tears say otherwise.
-
 ## How it works
 
 `main.ts` writes that single line to `/output/entry.txt`. Nothing else — no network, no input files, no dependencies. Run it with Node 22+:
